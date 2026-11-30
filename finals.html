@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile</title>
+  <link rel="stylesheet" href="finals.css" />
+</head>
+<body>
+
+  <!-- Hidden anchor targets so pure CSS can switch themes & sections -->
+  <span id="home" class="page-target"></span>
+  <span id="about" class="page-target"></span>
+  <span id="skills" class="page-target"></span>
+  <span id="portfolio" class="page-target"></span>
+  <span id="gallery" class="page-target"></span>
+  <span id="contact" class="page-target"></span>
+
+  <div class="page-wrapper">
+    <!-- Top Header & Navigation (Matches your wireframe) -->
+    <header class="top-header">
+      <div class="header-top-row">
+        <!-- Left Circular Profile Picture -->
+        <div class="profile-avatar">
+          <img src="picture/profile.jfif" alt="Jaden S. Feranil Profile Photo" />
+        </div>
+
+        <!--title sa gitna-->
+        <div class="header-center">
+            <h1 class="header-name">Welkam sayo Tao!</h1>
+            <h3 class="header-middle">ako si JADEN SABANDO FERANIL</h3>
+            <p class="header-subtitle"><strong>and You can call me JADE!</strong></p>
+        </div>
+           
+
+        <!-- Right Vinyl Record & Music Label -->
+        <div class="music-widget">
+          <div class="vinyl-disc">
+            <div class="vinyl-label"></div>
+          </div>
+          <span class="music-text">music</span>
+        </div>
+      </div>
+
+
+      <!--Navigation Tabs -->
+      <nav class="pill-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-pill pill-home">HOME</a>
+        <a href="#about" class="nav-pill pill-about">ABOUT</a>
+        <a href="#skills" class="nav-pill pill-skills">SKILLS</a>
+        <a href="#portfolio" class="nav-pill pill-portfolio">PORTFOLIO</a>
+        <a href="#gallery" class="nav-pill pill-gallery">GALLERY</a>
+        <a href="#contact" class="nav-pill pill-contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <!-- Dynamic Pastel Content Area -->
+    <main class="content-area">
+
+      <!-- SECTION 1: HOME -->
+      <section class="panel panel-home">
+        <span class="badge">BS Information Technology Student</span>
+        <h1>Hi, I'm Jaden S. Feranil</h1>
+        <p class="lead">
+          Welkam sa aking<strong> Personal Profile!</strong> dito makikilala nyo ng buo ang akng pagkatao.
+        </p>
+        <ul class="highlight-list">
+          <li><strong>Focus:</strong> Tumunganga sa Computer pag LAB TIME</li>
+          <li><strong>Background:</strong> STEM Strand Graduate (With Honors) &amp; IT Undergraduate</li>
+          <li><strong>Vibe:</strong> Building clean, practical solutions with a creative touch</li>
+        </ul>
+        <div class="cta-group">
+          <a href="#portfolio" class="btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ABOUT -->
+      <section class="panel panel-about">
+        <span class="badge">Personal Profile</span>
+        <h2>About Myself</h2>
+        <p>
+          I am an Information Technology student passionate about turning complex concepts into clean, user-friendly digital experiences. Whether writing structured HTML and CSS or organizing technical workflows, I enjoy refining details until everything works seamlessly.
+        </p>
+        <div class="two-col-grid">
+          <div class="info-box">
+            <h3>Education &amp; Credentials</h3>
+            <ul>
+              <li><strong>BS in Information Technology</strong> — Current Undergraduate</li>
+              <li><strong>Senior High School (STEM Strand)</strong> — AMA Computer College Cavite (Graduated with Honors)</li>
+              <li><strong>Certificate of Completion</strong> — Work Immersion 80 Hours</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Practical Experience</h3>
+            <ul>
+              <li><strong>Work Immersion Trainee</strong> — 1024 Construction and Development Corporation (82 Hours)</li>
+              <li>Assisted with site measurements, floor plan verifications, document sorting, and timekeeping.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: SKILLS -->
+      <section class="panel panel-skills">
+        <span class="badge">Capabilities</span>
+        <h2>Technical &amp; Creative Skills</h2>
+        <p>
+          A combination of front-end development fundamentals, programming logic, and visual layout tools I use for academic and personal projects:
+        </p>
+        <div class="three-col-grid">
+          <div class="skill-card">
+            <h3>Design &amp; Media</h3>
+            <ul>
+              <li>Canva &amp; Figma Layouting</li>
+              <li>Infographics &amp; Poster Design</li>
+              <li>Custom Digital Stickers</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools &amp; Workflow</h3>
+            <ul>
+              <li>Visual Studio Code, &amp; IDLE</li>
+              <li>Microsoft &amp; Documentation</li>
+              <li>Mixed-Methods Research &amp; Data Tallying</li>
+              <li>Team Collaboration &amp; Timekeeping</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: PORTFOLIO -->
+      <section class="panel panel-portfolio">
+        <span class="badge">Featured Projects</span>
+        <h2>My Portfolio</h2>
+        <p>
+          Here are key academic, technical, and research milestones that highlight my growth:
+        </p>
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <img src="picture/r1.jfif" alt="Personal Profile Website Preview" />
+            <div class="project-body">
+              <h5>Practical Research I</h5>
+              <h3>Factors Influenced Grade 11 Students Decision to Pursue STEM as Their Academic Track at AMA COMPUTER COLLEGE CAVITE</h3>
+              <p>Co-authored: Almenarion, Austin Jhay.,Dublin, Althea., Marquez, Blezed Jirah C., Reyes, Nica Shane B. and defended a Qualitative research study surveying 50 senior high students.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="picture/r3.jfif" alt="SHS Research Study Poster" />
+            <div class="project-body">
+              <h5>Practical Research II</h5>
+              <h3>Relationship Betweeen E-cigarette Use Frequency and Respiratory Health Symptoms Among AMA COMPUTER COLLEGE STUDENTS </h3>
+              <p>Co-authored: Almenarion, Austin Jhay., Marquez, Blezed Jirah C., Reyes, Nica Shane B. and defended a mixed-methods research study surveying 63 Grade 11 and 12 STEM learners.</p>
+              <a href="#about" class="text-link">Read Background &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="picture/f7.jfif" alt="f7" />
+            <div class="project-body">
+              <h5>3 I's Mixed Method</h5>
+              <h3>Effects of Music on Study Efficiency</h3>
+              <p>Co-authored: Almenarion, Austin Jhay., Marquez, Blezed Jirah C., Reyes, Nica Shane B.</p>
+            </div>
+          </article>
+
+           <article class="project-card">
+            <img src="picture/r5.jfif" alt="SHS Research Study Poster" />
+            <div class="project-body">
+              <h5>KOMPAN G12</h5>
+              <h3>Pananaw at Karanasan ng mga Mag-aaral sa Paggamit ng Artificial Intelligence bilang Kasangkapan sa Paggawa ng Pananaliksik.</h3>
+              <p>Co-authored: Almenarion, Austin Jhay., Marquez, Blezed Jirah C., Reyes, Nica Shane B.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="picture/r4.jfif" alt="SHS Research Study Poster" />
+            <div class="project-body">
+                <h5>WORK IMMERSION G12</h5>
+              <h3>Finished an 80 Hours Work Immersion at 1024 Construction and Development Corporation. </h3>
+              <p>with my Co-Tres Mariassss</p>
+              <a href="#about" class="text-link">Read Background &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="picture/f8.jfif" alt="f8" />
+            <div class="project-body">
+                <h5>College Seminar</h5>
+              <h3>ETHICAL USE OF ARTIFICIAL INTELLIGENCE (AI) TECHNOLOGY: Separating Facts from Hype, AI Dependency, Security and Data Privacy. </h3>
+              <p>First Seminar</p>
+              <a href="#about" class="text-link">Read Background &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SECTION 5: GALLERY -->
+      <section class="panel panel-gallery">
+        <span class="badge">Creative Corner</span>
+        <h2>Gallery &amp; Hobbies</h2>
+        <p>
+          Outside of coding and coursework, I enjoy designing digital posters, custom stickers, and listening to OPM bands like Ben&amp;Ben while studying.
+        </p>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="picture/g1.jfif" alt="g1" />
+            <figcaption>welcome 2026 &hearts;  </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/f1.jfif" alt="f1" />
+            <figcaption>Grad Fam Pic &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/f5.jfif" alt="f5" />
+            <figcaption>Austin and Judesha &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g2.jfif" alt="g2" />
+            <figcaption>Full Siblings Photo 2025 &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g3.jfif" alt="g3" />
+            <figcaption>Mama &amp; RamJay &hearts; </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/tt.jfif" alt="tt" />
+            <figcaption>Nanay & Tatay &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g4.jfif" alt="g4" />
+            <figcaption>Cousins outing 2025 &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g5.jfif" alt="g5" />
+            <figcaption>First Picnic 2025 &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g6.jfif" alt="g6" />
+            <figcaption>Research Bonding with OG's &hearts;</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="picture/g7.jfif" alt="g7" />
+            <figcaption>Papa's Family &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/g8.jfif" alt="g8" />
+            <figcaption>Big FAM &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/g9.jfif" alt="g9" />
+            <figcaption>Panahon ng Mesopotamia &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/g10.jfif" alt="g10" />
+            <figcaption>With my Thirteen &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/g11.jfif" alt="g11" />
+            <figcaption>Randommm &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/f3.jfif" alt="f3" />
+            <figcaption>STEM 1 with Sir Ferdiee, AYAAANN!! &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/f2.jfif" alt="f2" />
+            <figcaption>Thirteen Pictorial &hearts;</figcaption>
+          </figure>
+
+           <figure class="gallery-item">
+            <img src="picture/f4.jfif" alt="f4" />
+            <figcaption>Thirteen Graduation &hearts;</figcaption>
+          </figure>
+
+         <figure class="gallery-item">
+            <img src="picture/f6.jfif" alt="f6" />
+            <figcaption>Immersion Fam &hearts;</figcaption>
+          </figure>
+
+
+        </div>
+      </section>
+
+      <!-- SECTION 6: CONTACT -->
+      <section class="panel panel-contact">
+        <span class="badge">Let's Connect</span>
+        <h2>Contact Me</h2>
+        <p>
+          Have a question about my projects, want to collaborate on a web design task, or just want to say hello? Reach out through any of the links below!
+        </p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:Jadenferanil13@gmail.com">Jadenferanil13@gmail.com</a></li>
+          <li><strong>Cellphone #: 0966 082 9528</strong></li>
+          <li><strong>Instagram:</strong> <a href="https://Instagram.com" target="_blank" rel="noopener"><Instagram class="com">Itsme_jeyddd</a></li>
+          <li><strong>Facebook:</strong> <a href="https://Facebook.com" target="_blank" rel="noopener"><Facebook class="com">Jaden Feranil</a></li>
+          <li><strong>Discord:</strong> <a href="https://Discord.com" target="_blank" rel="noopener"><Discord class="com">itsme_jeyddd</a></li>
+          <li><strong>Location: 329 Karangalan St., Buenavista III, City of General Trias, Cavite, Philippines</strong></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Jadeeeee</p>
+    </footer>
+  </div>
+
+</body>
+</html>
